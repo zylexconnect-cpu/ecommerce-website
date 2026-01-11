@@ -1,0 +1,23 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Zylex Logo - Matching Reference Exactly
+    Colors from reference:
+    - Navy: #1E3A5F (dark navy blue)
+    - Blue swoosh: #29ABE2 (bright sky blue)
+  -->
+  
+  <!-- Top bar - Dark Navy (parallelogram) -->
+  <path d="M4,6 L34,6 L30,14 L4,14 Z" fill="#1E3A5F"/>
+  
+  <!-- Blue swoosh - thick diagonal that forms bottom of Z -->
+  <path d="M30,6 L40,6 L40,12 L16,48 L4,48 L4,40 L24,12 L30,6 Z" fill="#29ABE2"/>
+  
+  <!-- Blue bottom bar extension -->
+  <path d="M4,40 L4,48 L40,48 L40,40 L16,40 Z" fill="#29ABE2"/>
+  
+  <!-- "ylex" text - Dark Navy -->
+  <text x="44" y="44" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="700" fill="#1E3A5F">ylex</text>
+  
+  <!-- "Built to Outperform" tagline -->
+  <text x="58" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic" fill="#A8B0BC">Built to Outperform</text>
+</svg>
